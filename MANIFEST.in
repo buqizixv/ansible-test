@@ -1,1 +1,2 @@
-include README.rst ansible_test/resources/Dockerfile.j2 ansible_test/resources/inventory.yml ansible_test/resources/playbook.yml
+include README.rst
+recursive-include ansible_test/resources *.j2 *.yml
